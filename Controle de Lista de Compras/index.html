@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Lista de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CONTROLE DE LISTA DE COMPRAS</h1>
+
+    <label for="produto">Digite o produto:</label>
+    <input type="text" id="produto" placeholder="Ex: Arroz, Feijão, Leite...">
+    <button id="btnAdicionar">Adicionar Produto</button>
+    <button id="btnLimpar">Limpar Lista</button>
+
+    <ul id="lista"></ul>
+
+    <div id="status">
+        <p>Comprados: <span id="comprados">0</span></p>
+        <p>Faltando: <span id="faltando">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
